@@ -1,0 +1,5 @@
+Q1: Idempotent means running a playbook repeatedly produces the same result. The second run showing changed=0 proved that my playbook is idempotent.
+
+Q2: Ping failed initially because the Docker containers did not have Python installed. The raw command installed Python before running the ping module.
+
+Q3: The Reload nginx handler did not run during the second run because the HTML template had not changed, so Ansible did not notify the handler.
